@@ -5,6 +5,8 @@ import com.photostudio.enums.Role;
 import jakarta.persistence.*;
 import lombok.*;
 
+//User Entity
+
 @Entity
 @Table(name = "user_credentials")
 @Getter
